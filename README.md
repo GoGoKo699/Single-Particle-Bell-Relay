@@ -12,6 +12,14 @@ The protocol erases microscopic labels coherently and filters neighboring charge
 - [Learning guide and 30 milestones](learning/README.md) · [Bibliography and comparisons](references/README.md) · [Reader map](llms.txt)
 - Run `python3 verification/check.py` from the repository root. [Requirements and expected output](verification/README.md)
 
+## Exact pairs between two leaves
+
+Optimal success on G(n, 2/n) is Θ(n⁻²ᐟ³). On a triangle the protocol delivers 8/32, although feasible records weigh 10/32.
+
+Adaptive local measurements and a one-leaf filter turn those alternatives into a usable Bell pair. See also [Photon-Entanglement-Percolation](https://github.com/GoGoKo699/Photon-Entanglement-Percolation). Relay totals turn graph orientations into coherent alternatives.
+
+[Result and argument](science/leaf-routing.md)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

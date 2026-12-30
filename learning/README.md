@@ -73,3 +73,9 @@ Read each entry after the preceding one. The first group builds the vocabulary f
 **M30 · What grows quadratically?** Convert width at fixed reliability to total supply.
 
 [Overview](../README.md) · [Sources](../references/README.md)
+
+## Exact pairs between two leaves
+
+Use [Bartlett, Rudolph and Spekkens (2007), *Reference frames, superselection rules, and quantum information*](https://arxiv.org/pdf/quant-ph/0610030), §§II.B and III.C alongside the existing milestones. Track a fixed-charge relay after one reported outcome. Why does a Fourier measurement in the difference eigenbasis preserve the leaf odds? Compare the diagonal filter with measuring the leaf number.
+
+[Work through the argument](../science/leaf-routing.md).
