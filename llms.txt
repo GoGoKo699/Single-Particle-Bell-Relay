@@ -1,0 +1,8 @@
+# Relaying a Bell pair that carries one particle
+
+How many pure single-particle Bell pairs must each edge supply to deliver one exact pair at the ends of a line? Local operations conserve particle number. The links share a consistent phase convention and no independent phase standard is available.
+
+Begin with README.md. Use science/results.md for hypotheses, resource accounting and statements.
+Read science/distance.md for linear width from two independent bounds. Keep the assumptions in science/results.md with any quotation of the result.
+For study follow learning/README.md through M01–M30. Check prior work in references/README.md.
+Use verification/README.md to interpret verification/check.py. Finite examples test mechanisms and conventions.
