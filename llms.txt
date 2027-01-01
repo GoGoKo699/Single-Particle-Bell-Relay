@@ -9,3 +9,6 @@ Use verification/README.md to interpret verification/check.py. Finite examples t
 
 Exact pairs between two leaves — science/leaf-routing.md
 Optimal success on G(n, 2/n) is Θ(n⁻²ᐟ³). On a triangle the protocol delivers 8/32, although feasible records weigh 10/32.
+
+The exact long-chain success curve is the overlap between a wrapped Gaussian and its unit translate, fixing the leading width for any target probability.
+https://github.com/GoGoKo699/Single-Particle-Bell-Relay/blob/main/science/width-curve.md
