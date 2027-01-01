@@ -6,6 +6,14 @@ At 90% success, the minimum width grows **linearly with the number of links L**.
 
 The protocol erases microscopic labels coherently and filters neighboring charge values. The delivered pair retains coherence between different local particle numbers.
 
+## A sharp link budget for any success target
+
+The exact long-chain success curve is the overlap between a wrapped Gaussian and its unit translate, fixing the leading width for any target probability.
+
+[Read the argument](science/width-curve.md) · [Check the example](verification/check_width_curve.py)
+
+Run `python3 verification/check_width_curve.py` from the repository root.
+
 ## Read and reproduce
 
 - [Model and theorem](science/results.md) · [Linear width from two independent bounds](science/distance.md)
